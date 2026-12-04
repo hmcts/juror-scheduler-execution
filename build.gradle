@@ -250,7 +250,7 @@ dependencies {
   implementation 'org.springframework:spring-webflux:7.0.9'
 
 
-  testImplementation(platform('org.junit:junit-bom:5.14.4'))
+  testImplementation(platform('org.junit:junit-bom:5.14.5'))
   testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
   testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
   testImplementation group: 'org.springframework.boot', name: 'spring-boot-starter-test', {
