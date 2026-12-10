@@ -21,16 +21,16 @@ plugins {
   id 'jacoco'
   id 'io.spring.dependency-management' version '1.1.7'
   id 'org.springframework.boot' version "${springBootVersion}"
-  id 'org.owasp.dependencycheck' version '12.0.2'
-  id 'com.github.ben-manes.versions' version '0.52.0'
-  id 'org.sonarqube' version '6.0.1.5171'
+  id 'org.owasp.dependencycheck' version '12.2.2'
+  id 'com.github.ben-manes.versions' version '0.67.0'
+  id 'org.sonarqube' version '6.3.1.5724'
 }
 
 // Keep Netty modules aligned on a version fixing CVE-2026-89044.
 ext["netty.version"] = "4.2.21.Final"
 
 group = 'uk.gov.hmcts.juror'
-version = '5.34.1'
+version = '5.35.0'
 
 java {
   toolchain {
@@ -189,8 +189,8 @@ repositories {
 }
 
 dependencies {
-  implementation 'org.apache.tomcat.embed:tomcat-embed-core:10.1.61'      // upgraded from 10.1.55 - CVE-2026-59083, CVE-2026-59084 fix
-  implementation 'org.apache.tomcat.embed:tomcat-embed-websocket:10.1.61' // upgraded from 10.1.55 - CVE-2026-59083, CVE-2026-59084 fix
+  implementation 'org.apache.tomcat.embed:tomcat-embed-core:10.1.62'      // upgraded from 10.1.55 - CVE-2026-59083, CVE-2026-59084 fix
+  implementation 'org.apache.tomcat.embed:tomcat-embed-websocket:10.1.62' // upgraded from 10.1.55 - CVE-2026-59083, CVE-2026-59084 fix
   implementation 'com.github.hmcts:juror-spring-support-library:2.0.0:plain@jar'
   implementation platform("org.springframework.boot:spring-boot-dependencies:${springBootVersion}")
 
@@ -247,10 +247,10 @@ dependencies {
 
   // Web requests
   implementation 'org.springframework.boot:spring-boot-starter-webclient'
-  implementation 'org.springframework:spring-webflux:7.0.9'
+  implementation 'org.springframework:spring-webflux:7.1.0'
 
 
-  testImplementation(platform('org.junit:junit-bom:5.14.4'))
+  testImplementation(platform('org.junit:junit-bom:5.14.5'))
   testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
   testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
   testImplementation group: 'org.springframework.boot', name: 'spring-boot-starter-test', {
